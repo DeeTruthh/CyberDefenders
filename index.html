@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberDefenders Education | Protect. Learn. Defend.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07111f;--panel:#0d1a2c;--panel2:#102238;--text:#f4f8ff;--muted:#9fb0c5;--accent:#36d399;--blue:#5da9ff;--line:#20344c}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.container{width:min(1120px,92%);margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.logo{display:flex;gap:11px;align-items:center;font-family:"Space Grotesk";font-weight:700;font-size:1.12rem}.shield{width:34px;height:38px;display:grid;place-items:center;background:linear-gradient(145deg,var(--accent),var(--blue));clip-path:polygon(50% 0,91% 15%,84% 68%,50% 100%,16% 68%,9% 15%);color:#06121f;font-weight:800}
+.navlinks{display:flex;gap:28px}.navlinks a{color:var(--muted);text-decoration:none;font-size:.92rem}.navlinks a:hover{color:#fff}.btn{display:inline-block;text-decoration:none;padding:12px 18px;border-radius:9px;font-weight:700;font-size:.9rem}.btn-primary{background:var(--accent);color:#062017}.btn-outline{border:1px solid #35506c;color:#fff}
+.hero{padding:92px 0 85px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-120px;background:radial-gradient(circle,rgba(54,211,153,.14),transparent 65%);pointer-events:none}
+.eyebrow{color:var(--accent);font-size:.82rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:18px}.hero h1{font-family:"Space Grotesk";font-size:clamp(2.7rem,6vw,5.1rem);line-height:1.02;max-width:800px;letter-spacing:-.045em}.hero h1 span{color:var(--accent)}.hero p{color:var(--muted);max-width:650px;font-size:1.08rem;margin:24px 0 31px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:60px}.stat{background:rgba(13,26,44,.75);border:1px solid var(--line);padding:22px;border-radius:12px}.stat strong{font:700 1.65rem "Space Grotesk";display:block}.stat span{color:var(--muted);font-size:.86rem}
+section{padding:82px 0}.section-head{max-width:680px;margin-bottom:35px}.section-head h2{font:700 clamp(2rem,4vw,3rem) "Space Grotesk";letter-spacing:-.03em}.section-head p{color:var(--muted);margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);padding:27px;border-radius:14px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#355875}.icon{width:43px;height:43px;border-radius:10px;background:#132a40;display:grid;place-items:center;color:var(--accent);font-weight:800;margin-bottom:20px}.card h3{font-size:1.1rem;margin-bottom:8px}.card p{color:var(--muted);font-size:.92rem}
+.dark{background:#091827;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.program{display:flex;gap:25px;align-items:center}.program-text{flex:1}.program-box{flex:1;background:linear-gradient(145deg,#102a40,#0c1828);border:1px solid #25425e;border-radius:18px;padding:28px}.terminal{background:#06101c;border-radius:12px;border:1px solid #20384e;overflow:hidden}.terminal-top{padding:10px 14px;border-bottom:1px solid #20384e;color:#70879d;font-size:.75rem}.terminal pre{padding:20px;color:#b9ffd9;font:500 .84rem/1.8 monospace;white-space:pre-wrap}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.person{background:var(--panel);border:1px solid var(--line);padding:24px;border-radius:14px}.avatar{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#234c70,#15382f);font-weight:800;margin-bottom:15px}.role{color:var(--accent);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}.person p{color:var(--muted);font-size:.88rem;margin-top:8px}
+.cta{background:linear-gradient(120deg,#0f2b3b,#0b1a2a);border:1px solid #25445d;border-radius:18px;padding:45px;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font:700 2rem "Space Grotesk"}.cta p{color:var(--muted);margin-top:7px}
+footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}.footer-flex{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.notice{margin-top:14px;color:#7f94a9}
+@media(max-width:760px){.navlinks{display:none}.grid,.team,.stats{grid-template-columns:1fr}.hero{padding-top:65px}.program{flex-direction:column}.program-box{width:100%}.cta{flex-direction:column;align-items:flex-start;padding:30px}}
+</style>
+</head>
+<body>
+<header class="container nav">
+  <a class="logo" href="#"><span class="shield">C</span> CyberDefenders Education</a>
+  <nav class="navlinks">
+    <a href="#programs">Programs</a><a href="#about">About</a><a href="#team">Team</a><a href="#contact">Schools</a>
+  </nav>
+  <a class="btn btn-outline" href="#contact">Invite Us</a>
+</header>
+
+<main>
+<section class="hero">
+<div class="container">
+<div class="eyebrow">Cybersecurity Education • Atlanta, Georgia</div>
+<h1>Build the next generation of <span>cyber defenders.</span></h1>
+<p>CyberDefenders Education brings practical cybersecurity education into schools through interactive workshops, career exploration, and beginner-friendly challenges designed for students.</p>
+<div class="actions"><a class="btn btn-primary" href="#programs">Explore Programs</a><a class="btn btn-outline" href="#contact">Bring CyberDefenders to Your School</a></div>
+<div class="stats"><div class="stat"><strong>15+</strong><span>Student workshop topics</span></div><div class="stat"><strong>90 min</strong><span>Standard school session</span></div><div class="stat"><strong>100%</strong><span>Beginner-friendly activities</span></div></div>
+</div>
+</section>
+
+<section id="programs">
+<div class="container">
+<div class="section-head"><div class="eyebrow">What We Teach</div><h2>Cybersecurity made practical.</h2><p>Students learn the habits, concepts, and career skills that help them navigate a connected world.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">01</div><h3>Digital Safety</h3><p>Password security, account protection, privacy, and responsible online behavior.</p></div>
+<div class="card"><div class="icon">02</div><h3>Phishing Awareness</h3><p>Students learn how to identify suspicious messages, links, requests, and common social-engineering tactics.</p></div>
+<div class="card"><div class="icon">03</div><h3>Cyber Careers</h3><p>Explore security analyst, digital forensics, incident response, cloud security, and other career paths.</p></div>
+<div class="card"><div class="icon">04</div><h3>Incident Response</h3><p>A safe fictional breach scenario teaches students how a security team investigates and responds.</p></div>
+<div class="card"><div class="icon">05</div><h3>Digital Forensics</h3><p>Students follow a simulated evidence trail and practice thinking like a cybersecurity investigator.</p></div>
+<div class="card"><div class="icon">06</div><h3>Security Challenges</h3><p>Beginner-friendly puzzles help students apply concepts while working collaboratively.</p></div>
+</div>
+</div>
+</section>
+
+<section class="dark" id="about">
+<div class="container program">
+<div class="program-text">
+<div class="eyebrow">Our Approach</div><h2>Learn it. Test it. Defend it.</h2>
+<p style="color:var(--muted);margin:15px 0 25px">We believe students learn cybersecurity best when they can connect classroom concepts to realistic, age-appropriate scenarios. Our workshops are designed to make technology careers feel accessible.</p>
+<a class="btn btn-primary" href="#contact">Request a Workshop</a>
+</div>
+<div class="program-box"><div class="terminal"><div class="terminal-top">CYBERSHIELD // STUDENT LAB</div><pre>$ incident_status
+> suspicious_login detected
+> review evidence
+> identify risk
+> recommend response
+
+STATUS: TRAINING SCENARIO
+ACCESS: STUDENT-SAFE</pre></div></div>
+</div>
+</section>
+
+<section id="team">
+<div class="container">
+<div class="section-head"><div class="eyebrow">Meet the Team</div><h2>People who make security approachable.</h2></div>
+<div class="team">
+<div class="person"><div class="avatar">MJ</div><div class="role">Founder & CEO</div><h3>Marcus Johnson</h3><p>Cybersecurity educator focused on making technical careers accessible to students.</p></div>
+<div class="person"><div class="avatar">TR</div><div class="role">Program Director</div><h3>Taylor Reed</h3><p>Designs school workshops and hands-on learning experiences for beginner students.</p></div>
+<div class="person"><div class="avatar">DK</div><div class="role">Security Instructor</div><h3>Daniel Kim</h3><p>Leads practical lessons in security fundamentals, investigations, and incident response.</p></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="cta"><div><div class="eyebrow">For Schools</div><h2>Ready to bring cybersecurity to your students?</h2><p>Invite CyberDefenders Education for a student workshop or career-focused presentation.</p></div><a class="btn btn-primary" href="mailto:schools@cyberdefenderseducation.example">Contact Our Team</a></div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container footer-flex"><div>© 2026 CyberDefenders Education</div><div>Atlanta, Georgia • Education & Cybersecurity</div></div>
+<div class="container notice">Fictional organization created as a student project. This website is a demonstration and does not represent a real cybersecurity company.</div>
+</footer>
+</body>
+</html>
